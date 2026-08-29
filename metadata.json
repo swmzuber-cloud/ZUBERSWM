@@ -1,0 +1,7 @@
+{
+  "name": "Siraj Arts",
+  "description": "Printing & Signage Hub in Sawai Madhopur. Order Flex Banners, Glow Boards, Hoardings, Vinyl Prints, and Number Plates directly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
